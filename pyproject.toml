@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pr-theme"
+version = "0.1.0"
+description = "Consistent matplotlib figures across all projects."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["matplotlib"]
+
+[tool.setuptools]
+py-modules = ["pr_theme"]

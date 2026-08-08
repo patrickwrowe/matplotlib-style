@@ -1,5 +1,11 @@
 # Consistent matplotlib figures across all projects. Easily.
 
+## Install
+
+```bash
+pip install -e /path/to/matplotlib-style   # editable, tracks your edits
+```
+
 ```python
 %matplotlib inline
 ```
